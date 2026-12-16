@@ -1,26 +1,32 @@
 # Obsidian
 
-**A virtual environment for workloads that need an explicit boundary.**
+**What should a virtual machine be allowed to read, write and recover?**
 
-Obsidian is a Lucid Studios project exploring how to run a workload in its own virtual machine, control what crosses the boundary and recover from an unexpected stop.
+Obsidian is a Lucid Studios experiment in running workloads inside a virtual machine with explicit rules for input, output and recovery. The host supervises the machine and checks the conditions for starting or resuming work.
 
-**Project status — experimental.** This repository contains the project overview and design notes. There is no public installer, executable or source release yet.
+**Experimental · Documentation only.** No public installer, executable or source package is available.
 
-![Obsidian design with one inbound passage and one outbound passage, both closed around an empty virtual machine](boundary.svg)
+## Latest experiment · 16 December 2026
 
-## What would you use it for?
+We moved a set of 32 runtime files between two test environments on one computer. A tool on the host wrote encrypted synthetic records to a selected directory. The running guest kept the same boot and had no storage drive attached.
 
-Imagine running a build with only the inputs you approved. You want to know what entered, what came out, and whether a restart changed those conditions. That is the use case guiding Obsidian. The first prototype starts one step earlier, with an empty environment and both passages closed.
+[Read the storage and transfer results](STORAGE.md) · [Explore the original prototype](PROTOTYPE.md)
+
+## The starting point
+
+![The original prototype has an empty virtual machine between closed input and output passages](boundary.svg)
+
+Imagine giving a build system a source archive and asking for one compiled package back. Which files can it read? Where can it write? If the build stops halfway through, how do you know whether it already delivered the package?
+
+We started with an empty virtual machine and both passages closed. That let us study how the supervisor responds to a stop before introducing a workload.
 
 ## What happens when it stops?
 
 | Situation | Intended behavior |
 | --- | --- |
 | An operator requests a stop | Keep the environment stopped until a new start is requested. |
-| The virtual machine exits unexpectedly | Check the inputs before attempting a bounded recovery. |
-| The supervisor cannot establish what happened | Pause recovery and surface the uncertainty for review. |
-
-Read the [prototype notes](PROTOTYPE.md) for the scope of the current work and how to interpret the results.
+| The virtual machine exits unexpectedly | Check the expected inputs and the retry limit before attempting recovery. |
+| The supervisor cannot establish what happened | Pause recovery and show the operator what remains uncertain. |
 
 ## Follow the project
 

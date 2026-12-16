@@ -28,11 +28,11 @@ We started with an empty virtual machine and both passages closed. That let us s
 | The virtual machine exits unexpectedly | Check the expected inputs and the retry limit before attempting recovery. |
 | The supervisor cannot establish what happened | Pause recovery and show the operator what remains uncertain. |
 
-## Alpha access
+## Public Alpha and Lab certification
 
-The first Alpha will be invitation only. A Lucid Studios team member will verify each tester by email before granting private access to a specific build. Invitations are not open yet.
+We plan to publish the Obsidian Alpha for public download. Anyone will be able to download the build without email verification. The build is still in testing.
 
-If you receive an invitation, reply privately from the address that received it. Keep your email address and invitation out of public issues. Do not send passwords, recovery keys or one-time sign-in codes.
+Downloading or running Obsidian grants no Lab verification or certification. Both require separate review through email. Keep personal information and requests for certification out of public issues.
 
 ## Follow the project
 

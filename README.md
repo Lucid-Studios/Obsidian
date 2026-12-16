@@ -28,6 +28,12 @@ We started with an empty virtual machine and both passages closed. That let us s
 | The virtual machine exits unexpectedly | Check the expected inputs and the retry limit before attempting recovery. |
 | The supervisor cannot establish what happened | Pause recovery and show the operator what remains uncertain. |
 
+## Alpha access
+
+The first Alpha will be invitation only. A Lucid Studios team member will verify each tester by email before granting private access to a specific build. Invitations are not open yet.
+
+If you receive an invitation, reply privately from the address that received it. Keep your email address and invitation out of public issues. Do not send passwords, recovery keys or one-time sign-in codes.
+
 ## Follow the project
 
 - [Releases](https://github.com/Lucid-Studios/Obsidian/releases) will list public builds when available.

@@ -34,6 +34,16 @@ We plan to publish the Obsidian Alpha for public download. Anyone will be able t
 
 Downloading or running Obsidian grants no Lab verification or certification. Both require separate review through email. Keep personal information and requests for certification out of public issues.
 
+### Build your own verifier
+
+You can write your own verifier and report your findings independently. No Lab email is needed for that work. State which build you checked, what you measured and what passed or failed.
+
+For a basic SHA-256 test, use exactly three bytes in hexadecimal, 61 62 63 (ASCII abc without a newline). Your verifier should return this lowercase digest.
+
+    ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+
+Appending a newline should produce a different digest. This example tests the hashing step only. For a release, hash the original archive before extraction and compare it with the digest in the authenticated release index. A match alone cannot establish who published the index or how the software behaves.
+
 ## Follow the project
 
 - [Releases](https://github.com/Lucid-Studios/Obsidian/releases) will list public builds when available.

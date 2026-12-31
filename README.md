@@ -55,3 +55,8 @@ Appending a newline should produce a different digest. This example tests the ha
 - [Project Sanctuary](https://github.com/Lucid-Studios/Project-Sanctuary) is a related Lucid Studios project. Obsidian is designed to stand alone.
 
 Obsidian is an independent Lucid Studios project unrelated to the Obsidian note-taking application.
+
+
+## Software release policy
+
+Lucid Studios publishes its software under the [MIT License](LICENSE). Separately licensed material retains its own notices. This documentation repository currently distributes no software package.

@@ -6,11 +6,15 @@ Obsidian is a Lucid Studios experiment in running workloads inside a virtual mac
 
 **Experimental · Documentation only.** No public installer, executable or source package is available.
 
-## Latest experiment · 16 December 2026
+## Host storage experiment · 16 December 2026
 
 We moved a set of 32 runtime files between two test environments on one computer. A tool on the host wrote encrypted synthetic records to a selected directory. The running guest kept the same boot and had no storage drive attached.
 
 [Read the storage and transfer results](STORAGE.md) · [Explore the original prototype](PROTOTYPE.md)
+
+### What the experiment established
+
+The host could move the selected files and check its own records. The guest stayed on the same boot, so this result leaves guest storage, restart recovery and portability to another computer untested. Use [the prototype](PROTOTYPE.md) for the earlier design and [the experiment](STORAGE.md) for the conditions of the test.
 
 ## The starting point
 
